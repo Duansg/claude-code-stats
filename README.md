@@ -69,7 +69,7 @@ See [`config.example.json`](config.example.json) for all options:
 
 | Key | Type | Default | Description |
 |-----|------|---------|-------------|
-| `language` | `string` | `"en"` | UI language (`"en"` or `"de"`) |
+| `language` | `string` | `"en"` | UI language (`"en"`, `"de"`, or `"zh"`) |
 | `plan_history` | `array` | `[]` | Your subscription plan history |
 | `migration.enabled` | `bool` | `false` | Enable data from a migration backup |
 | `migration.dir` | `string` | `null` | Path to migration backup directory |
@@ -173,7 +173,8 @@ To preserve your data, add `cleanupPeriodDays` to your `~/.claude/settings.json`
 
 ## Localization
 
-The dashboard supports English and German. Set `"language": "en"` or `"language": "de"` in your `config.json`.
+The dashboard supports English, German, and Simplified Chinese. Set `"language": "en"`, `"language": "de"`, or `"language": "zh"` in your `config.json`.
+The `zh` locale uses the `zh-CN` locale code for Simplified Chinese in mainland China.
 
 To add a new language, create a file in `locales/` following the structure of [`locales/en.json`](locales/en.json).
 
